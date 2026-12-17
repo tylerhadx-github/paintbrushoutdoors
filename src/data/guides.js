@@ -411,11 +411,11 @@ export const guideProducts = [
   {
     slug: 'sd-hunt',
     projectId: 'sdhunt',
-    name: 'SD Hunt AI',
-    eyebrow: 'South Dakota draw research',
+    name: 'Paintbrush Hunt AI',
+    eyebrow: 'South Dakota and Wyoming hunt research',
     promise: 'See what is open, shortlist a unit, and keep your preference points with the account.',
-    lede: 'This is the research desk for South Dakota limited draws. You still apply with Game, Fish and Parks. The map shows odds and ranks after you sign in.',
-    openLabel: 'Open SD Hunt AI',
+    lede: 'This is the research desk for South Dakota limited draws and Wyoming deer, elk, and antelope units. You still apply with the state agency. South Dakota remains the default.',
+    openLabel: 'Open Paintbrush Hunt AI',
     story: ['see-what-is-open', 'explore-a-unit', 'preference-points'],
     hold: [
       'Compare tags lives at its own address and is not in the menu. Use it only if you open that page yourself.',
@@ -430,7 +430,7 @@ export const guideProducts = [
         [
           step(
             'Read Apply',
-            'Apply is headed as the South Dakota limited draw. Open windows show the draw, species, round, and how many days are left, plus a readiness chip such as Stats ready or Stats pending. Press Explore draw odds. Leftover tags use Map leftover quota. Later windows use Preview units.',
+            'Apply follows the selected state. South Dakota is the default. Open windows show the draw, species, round, and how many days are left, plus a readiness chip such as Stats ready or Stats pending. Press Explore draw odds. South Dakota leftover tags use Map leftover quota. Later windows use Preview units. When Wyoming windows are closed, Apply shows the WGFD application calendar.',
             'Could not load application windows means the list did not come back. Try the page again.',
           ),
           step(
@@ -452,7 +452,7 @@ export const guideProducts = [
         [
           step(
             'Filter units',
-            'The map is titled South Dakota hunt units. Set Species and License type. Map overlay can be Hunt Rank, Shoulder Rank, Trophy Rank, Draw odds, or Leftover quota. Rank and odds overlays ask you to sign in. Draw odds also asks for drawing round, residency, and preference points.',
+            'The map title follows the selected state. South Dakota is the default. Set Species and License type. South Dakota map overlays can be Hunt Rank, Shoulder Rank, Trophy Rank, Draw odds, or Leftover quota. Wyoming ranking stays off. Rank and odds overlays ask you to sign in. Draw odds also asks for drawing round, residency, and preference points.',
             'Open profile shows the unit code. An empty list says no units match.',
           ),
           step(
@@ -461,7 +461,7 @@ export const guideProducts = [
           ),
           step(
             'Open the tag',
-            'Linked tags include View draw results. The tag page can show a research-only warning, a 0-point resident success chip, and an official tag-fee table. Residency filters are All, Landowner, Resident, and Nonresident.',
+            'Linked tags include View draw results. The tag page can show a research-only warning, a 0-point success chip for the selected residency, and an official tag-fee table. Wyoming uses published nonresident odds, keeps ranking off, and does not load resident published odds. Residency filters are All, Landowner, Resident, and Nonresident.',
             'Signed out, the draw statistics ask you to sign up free.',
           ),
         ],
@@ -473,17 +473,17 @@ export const guideProducts = [
       guide(
         'preference-points',
         'Save your preference points',
-        'Bring the points from Go Outdoors onto your account so draw odds can use them.',
+        'Bring South Dakota Go Outdoors points onto your account, or type Wyoming points for the selected hunt seasons.',
         ['Website'],
         'The page shows a Saved chip after you confirm the points.',
         [
           step(
             'Open Preference points',
-            'Strategy hub has one card, Preference points, and an Open button. The page says points are tracked per draw season, not per species. You need to be signed in.',
+            'Strategy hub has one card, Preference points, and an Open button. The page says points are tracked per draw season, not per species. You need to be signed in. South Dakota remains the default.',
           ),
           step(
             'Import or type them',
-            'Import from Go Outdoors tells you to open My Preference Points on the official site, save the page as HTML, then use Go Outdoors HTML or Screenshot. You can also fill Point values and optional notes yourself.',
+            'For South Dakota, Import from Go Outdoors tells you to open My Preference Points on the official site, save the page as HTML, then use Go Outdoors HTML or Screenshot. You can also fill Point values and optional notes yourself. Wyoming uses typed season points. South Dakota Go Outdoors import stays on the South Dakota snapshot.',
           ),
           step(
             'Confirm',

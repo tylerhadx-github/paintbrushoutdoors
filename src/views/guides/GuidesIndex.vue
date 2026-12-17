@@ -68,7 +68,7 @@
 
   usePageMeta(computed(() => ({
     title: 'How to use Paintbrush Outdoors products',
-    description: 'Step-by-step guides for Public Hunting Atlas, SD Fish AI, SD Hunt AI, FishSD, and the rest of the Paintbrush Outdoors products.',
+    description: 'Step-by-step guides for Public Hunting Atlas, SD Fish AI, Paintbrush Hunt AI, FishSD, and the rest of the Paintbrush Outdoors products.',
     path: '/guides',
     jsonLd: {
       '@context': 'https://schema.org',
