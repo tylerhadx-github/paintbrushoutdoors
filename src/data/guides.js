@@ -386,23 +386,25 @@ export const guideProducts = [
       ),
       guide(
         'hotbite',
-        'Use SD HotBite on one lake',
-        'Pick the lake and the conditions, then read the map shading the page draws for that choice.',
+        'Use SD HotBite planning spots on one lake',
+        'On the SD Fish AI website, pick Angostura, Sheridan, Deerfield, Pactola, Shadehill, or Belle Fourche, set conditions, and read HotBite planning spots or shading.',
         ['Website'],
         'The HotBite map is showing the lake, season, and search mode you picked.',
         [
           step(
             'Set the lake and the conditions',
-            'Open SD HotBite. Choose Lake, Species, Display (Heatmap, Zones, or Both), Season, Time of day, and Search mode (Feeding areas, Structure, or Transition zones).',
+            'Open SD HotBite. Choose Lake (Angostura, Sheridan, Deerfield, Pactola, Shadehill, or Belle Fourche), Species, Display (Heatmap, Zones, or Both), Season, Time of day, and Search mode (Feeding areas, Structure, or Transition zones).',
           ),
           step(
             'Turn on the map layers you want',
-            'Map display can show the lake outline, Navionics contours, the Navionics water edge, and SD DepthShade. DepthShade stays off unless the lake is Angostura.',
+            'Map display can show the lake outline, Navionics contours, and the Navionics water edge under the HotBite overlay.',
             'Any disclaimer returned for that lake shows in a warning on the page.',
           ),
         ],
         [
-          'DepthShade is for Angostura only.',
+          'HotBite spots and shading are planning aids on the website. They are not navigation and they do not guarantee fish.',
+          'On Angostura, spots follow the remaining water when the reservoir is low.',
+          'FishSD mobile does not include HotBite yet.',
           'Read the warning on the page before you treat the shading as a place to fish.',
         ],
       ),
