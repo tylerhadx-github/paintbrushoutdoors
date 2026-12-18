@@ -115,7 +115,7 @@ export const guideScreens = {
     row('field', 'Lake'),
     row('field', 'Season'),
     row('check', 'Lake outline', true),
-    row('status', 'DepthShade stays off unless the lake is Angostura.'),
+    row('status', 'Lake outline and contours sit under the HotBite overlay.'),
   ]),
   'Read Apply': photo('sdhunt.png'),
   'Set up the hunt': browser('Hunt setup', [
